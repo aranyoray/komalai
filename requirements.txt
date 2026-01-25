@@ -1,15 +1,16 @@
-# Core ML
-torch>=2.0.0
-torchvision>=0.15.0
+# Core ML - CUDA 12.1 compatible (for L4 GPU)
+torch>=2.1.0
+torchvision>=0.16.0
 timm>=0.9.0
 
 # Detection & Pose
 ultralytics>=8.0.0
 mediapipe>=0.10.0
 
-# DensePose (optional, requires detectron2)
-# Install detectron2 separately: python -m pip install 'git+https://github.com/facebookresearch/detectron2.git'
-# Install densepose: pip install git+https://github.com/facebookresearch/detectron2@main#subdirectory=projects/DensePose
+# DensePose (optional - requires detectron2)
+# Install separately:
+# pip install 'git+https://github.com/facebookresearch/detectron2.git'
+# pip install 'git+https://github.com/facebookresearch/detectron2@main#subdirectory=projects/DensePose'
 
 # Image processing
 opencv-python>=4.8.0
@@ -23,5 +24,36 @@ google-cloud-storage>=2.10.0
 scikit-learn>=1.3.0
 pandas>=2.0.0
 
-# Optional: Fusion model
+# Fusion model
 xgboost>=2.0.0
+
+# Hyperparameter optimization
+optuna>=3.4.0
+
+# Explainability
+shap>=0.43.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Grad-CAM
+pytorch-grad-cam>=1.4.0
+
+# ONNX export & inference
+onnx>=1.15.0
+onnxruntime-gpu>=1.16.0
+onnxmltools>=1.12.0
+
+# Monitoring
+tensorboard>=2.15.0
+wandb>=0.16.0
+
+# Progress bars
+tqdm>=4.66.0
+
+# HTTP requests (for Slack notifications)
+requests>=2.31.0
+
+# Optional: Quantization
+# onnxruntime-extensions>=0.9.0
